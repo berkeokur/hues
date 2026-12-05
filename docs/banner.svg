@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect x="0" width="240" height="320" fill="#1B3A4B"/>
+    <rect x="240" width="240" height="320" fill="#3E7C8C"/>
+    <rect x="480" width="240" height="320" fill="#F2E8CF"/>
+    <rect x="720" width="240" height="320" fill="#E9A86B"/>
+    <rect x="960" width="240" height="320" fill="#C4553D"/>
+    <rect width="1200" height="320" fill="url(#fade)"/>
+    <rect x="390" y="96" width="420" height="128" rx="64" fill="#fff" opacity=".96"/>
+    <circle cx="470" cy="160" r="30" fill="#ff5f6d"/>
+    <path d="M470 130a30 30 0 0 1 29.5 24.6L470 160z" fill="#ffc371"/>
+    <path d="M499.5 154.6a30 30 0 0 1-10.4 28.4L470 160z" fill="#7bd88f"/>
+    <path d="M489.1 183a30 30 0 0 1-31.8 4.2L470 160z" fill="#4facfe"/>
+    <path d="M457.3 187.2a30 30 0 0 1-15.5-37.4L470 160z" fill="#a259ff"/>
+    <text x="520" y="183" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-3" fill="#1d1f24">hues</text>
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="600" text-anchor="middle">
+      <text x="120" y="292" fill="#fff" opacity=".85">#1B3A4B</text>
+      <text x="360" y="292" fill="#fff" opacity=".85">#3E7C8C</text>
+      <text x="600" y="292" fill="#1d1f24" opacity=".7">#F2E8CF</text>
+      <text x="840" y="292" fill="#1d1f24" opacity=".7">#E9A86B</text>
+      <text x="1080" y="292" fill="#fff" opacity=".85">#C4553D</text>
+    </g>
+  </g>
+</svg>
